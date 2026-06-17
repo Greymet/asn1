@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Volume Calibration Protocol</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="terminal-container">
+    <h1>AUDIO CALIBRATION</h1>
+    <p>Please select desired volume and pass the security check.</p>
+
+    <div class="control-group">
+      <label>Target Volume: <span id="target-display">50</span>%</label>
+      <input type="range" id="volume-slider" min="0" max="100" value="50">
+    </div>
+
+    <button id="start-btn">INITIATE SECURITY CHECK</button>
+
+    <h2 id="live-score-text" class="hidden">Score: <span id="live-score-number">0</span></h2>  
+    <h2 id="live-timer-text" class="hidden">Time Remaining: <span id="time-display">10</span>s</h2>
+    <h2 id="live-score-text" class="hidden">Score: <span id="live-score-number">0</span></h2>
+    
+    <div id="game-board" class="grid hidden">
+      <div class="cell" id="cell-0"></div>
+      <div class="cell" id="cell-1"></div>
+      <div class="cell" id="cell-2"></div>
+      <div class="cell" id="cell-3"></div>
+      <div class="cell" id="cell-4"></div>
+      <div class="cell" id="cell-5"></div>
+      <div class="cell" id="cell-6"></div>
+      <div class="cell" id="cell-7"></div>
+      <div class="cell" id="cell-8"></div>
+    </div>
+
+    
+
+    <div id="result-area" class="hidden">
+      <h2>CALIBRATION COMPLETE</h2>
+      <p>Security Score: <span id="score-display">0</span></p>
+      <h3 class="final-alert">Actual Volume Set To: <span id="final-volume">??</span>%</h3>
+      <button id="retry-btn" style="margin-top: 20px;">I AM UNSATISFIED</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
