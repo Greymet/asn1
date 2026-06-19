@@ -4,7 +4,7 @@ let score = 0;
 let gameInterval; 
 let gameTimeout;  
 let timeLeft = 10;
-let countdownInterval; // This will hold our 1-second ticking clock
+let countdownInterval;
 
 const retryBtn = document.getElementById('retry-btn');
 const liveTimerText = document.getElementById('live-timer-text');
